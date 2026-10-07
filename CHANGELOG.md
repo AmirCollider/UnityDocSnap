@@ -14,6 +14,34 @@ All notable changes to Unity DocSnap are documented in this file.
 > Nothing about installing or using the tool changes, and no feature moved
 > between editions.
 
+## [1.0.6] - 2026-10-07
+
+Persian in DocSnap's own windows, with Unity DirectTMP installed.
+
+### Fixed
+
+- **The windows draw Persian joined and right to left when Unity DirectTMP is
+  in the project.** IMGUI draws a string exactly as it is stored, so Persian
+  arrives on screen as separate letters running backwards; DocSnap has always
+  handed its Persian to DirectTMP to be prepared, finding it by name so that
+  it builds with or without it. It looked for one name only —
+  `DirectDisplayText.Prepare(string, int)` — and the DirectTMP 2.1.x releases
+  did not have it, so it found nothing and the windows stayed broken beside
+  the package that fixes them.
+
+  It now looks for that entry point first and, failing it, for the two halves
+  it is made of — `DirectShaper.Shape` and `DirectBidi.Reorder`, in every
+  DirectTMP from 2.0 on — and prepares each line itself, keeping every line
+  ending where it was. Any DirectTMP 2.x works; 2.1.15 brings the entry point
+  back.
+
+- **Four places drew Persian without preparing it at all**, whatever was
+  installed: the feature list in the licence window (each line's title and
+  description), the locked-feature list in the export window, the output-path
+  warning in Project Settings, and the "devices in use" count after an
+  activation — now one sentence prepared as a whole, so the numbers land on
+  the right side of it.
+
 ## [1.0.5] - 2026-09-16
 
 An export was unreadable on a phone. It is not any more.
