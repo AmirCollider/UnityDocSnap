@@ -1,22 +1,33 @@
-<svg class="ds-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Unity DocSnap mascot">
-  <polygon points="62,10 84,32 68,30 66,15" fill="#ffd166" stroke="#33223f" stroke-width="2.5" stroke-linejoin="round"/>
-  <line x1="59" y1="34" x2="72" y2="12" stroke="#33223f" stroke-width="4.5" stroke-linecap="round"/>
-  <line x1="59" y1="34" x2="72" y2="12" stroke="#ff6f90" stroke-width="3" stroke-linecap="round"/>
-  <rect x="53" y="30" width="7" height="7" rx="2" transform="rotate(45 56.5 33.5)" fill="#fff"/>
-  <polygon points="30,38 70,38 62,86 38,86" fill="#ffcfe2" stroke="#33223f" stroke-width="3.2" stroke-linejoin="round"/>
-  <g class="ds-boba">
-    <circle cx="42" cy="74" r="4" fill="#4a2f38" stroke="#33223f" stroke-width="1.4"/>
-    <circle cx="52" cy="78" r="4.4" fill="#4a2f38" stroke="#33223f" stroke-width="1.4"/>
-    <circle cx="61" cy="73" r="3.8" fill="#4a2f38" stroke="#33223f" stroke-width="1.4"/>
+<svg xmlns="http://www.w3.org/2000/svg" class="ds-logo" viewBox="0 0 100 100" role="img" aria-label="Unity DocSnap mascot">
+  <g transform="rotate(20 53.85 31.49)">
+    <rect x="50.72" y="5.05" width="6.25" height="30.05" rx="2.16" fill="#ff6f91" stroke="#35213f" stroke-width="2.4"/>
+    <path d="M51.92 11.54H55.77M51.92 18.51H55.77" stroke="#ffd166" stroke-width="2.88"/>
   </g>
-  <rect x="26" y="26" width="48" height="14" rx="7" fill="#ff9fb8" stroke="#33223f" stroke-width="3.2"/>
-  <ellipse cx="50" cy="32" rx="4" ry="3" fill="#33223f"/>
-  <circle cx="39" cy="52" r="3.6" fill="#33223f"/>
-  <circle cx="61" cy="52" r="3.6" fill="#33223f"/>
-  <circle cx="37.5" cy="50.5" r="1.2" fill="#fff"/>
-  <circle cx="59.5" cy="50.5" r="1.2" fill="#fff"/>
-  <ellipse cx="33" cy="58" rx="4.5" ry="3.2" fill="#ff6f90" opacity=".7"/>
-  <ellipse cx="67" cy="58" rx="4.5" ry="3.2" fill="#ff6f90" opacity=".7"/>
-  <path d="M45 58 Q50 63 55 58" stroke="#33223f" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-  <polygon class="ds-sparkle" points="16,64 19,71 26,72 19,76 18,83 13,78 6,79 10,72 8,65 15,68" fill="#a07be0" stroke="#33223f" stroke-width="1.6" stroke-linejoin="round"/>
+  <g stroke="#35213f" stroke-width="2.88" stroke-linejoin="round">
+    <path d="M27.88 39.9H72.12L65.87 89.18Q65.38 92.79 61.78 92.79H38.22Q34.62 92.79 34.13 89.18Z" fill="#ffd3e2"/>
+    <rect x="23.08" y="28.37" width="53.85" height="13.94" rx="6.97" fill="#ff9fb8"/>
+  </g>
+  <path d="M29.81 32.93H41.83" stroke="#ffd3e2" stroke-width="2.16" stroke-linecap="round"/>
+  <g fill="#35213f">
+    <circle cx="41.11" cy="55.29" r="3.61"/>
+    <circle cx="58.89" cy="55.29" r="3.61"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="39.9" cy="54.09" r="1.2"/>
+    <circle cx="57.69" cy="54.09" r="1.2"/>
+  </g>
+  <g fill="#ff6f91" opacity="0.6">
+    <ellipse cx="36.06" cy="61.54" rx="3.61" ry="2.16"/>
+    <ellipse cx="63.94" cy="61.54" rx="3.61" ry="2.16"/>
+  </g>
+  <path d="M45.43 59.86Q50 64.66 54.57 59.86" fill="none" stroke="#35213f" stroke-width="2.16" stroke-linecap="round"/>
+  <g class="ds-boba" fill="#5a3440" stroke="#35213f" stroke-width="1.2">
+    <circle cx="40.38" cy="77.64" r="3.85"/>
+    <circle cx="50" cy="78.37" r="3.85"/>
+    <circle cx="59.62" cy="77.64" r="3.85"/>
+    <circle cx="44.71" cy="86.06" r="3.85"/>
+    <circle cx="55.29" cy="86.06" r="3.85"/>
+  </g>
+  <path class="ds-sparkle" d="M12.5 70.19Q13.94 75.96 19.71 77.4Q13.94 78.85 12.5 84.62Q11.06 78.85 5.29 77.4Q11.06 75.96 12.5 70.19Z" fill="#9b7bc8"/>
+  <path class="ds-sparkle ds-sparkle-2" d="M86.54 51.92Q87.74 56.49 92.31 57.69Q87.74 58.89 86.54 63.46Q85.34 58.89 80.77 57.69Q85.34 56.49 86.54 51.92Z" fill="#ff85a2"/>
 </svg>

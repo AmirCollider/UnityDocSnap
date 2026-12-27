@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Unity DocSnap logo">
+  <defs>
+    <radialGradient id="ds-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5a3d4e"/>
+      <stop offset="1" stop-color="#1e1b25"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#1e1b25"/>
+  <circle cx="256" cy="256" r="240" fill="url(#ds-glow)"/>
+  <g transform="rotate(20 272 165)">
+    <rect x="259" y="55" width="26" height="125" rx="9" fill="#ff6f91" stroke="#35213f" stroke-width="10"/>
+    <path d="M264 82H280M264 111H280" stroke="#ffd166" stroke-width="12"/>
+  </g>
+  <g stroke="#35213f" stroke-width="12" stroke-linejoin="round">
+    <path d="M164 200H348L322 405Q320 420 305 420H207Q192 420 190 405Z" fill="#ffd3e2"/>
+    <rect x="144" y="152" width="224" height="58" rx="29" fill="#ff9fb8"/>
+  </g>
+  <path d="M172 171H222" stroke="#ffd3e2" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#35213f">
+    <circle cx="219" cy="264" r="15"/>
+    <circle cx="293" cy="264" r="15"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="214" cy="259" r="5"/>
+    <circle cx="288" cy="259" r="5"/>
+  </g>
+  <g fill="#ff6f91" opacity="0.6">
+    <ellipse cx="198" cy="290" rx="15" ry="9"/>
+    <ellipse cx="314" cy="290" rx="15" ry="9"/>
+  </g>
+  <path d="M237 283Q256 303 275 283" fill="none" stroke="#35213f" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#5a3440" stroke="#35213f" stroke-width="5">
+    <circle cx="216" cy="357" r="16"/>
+    <circle cx="256" cy="360" r="16"/>
+    <circle cx="296" cy="357" r="16"/>
+    <circle cx="234" cy="392" r="16"/>
+    <circle cx="278" cy="392" r="16"/>
+  </g>
+  <path d="M100 326Q106 350 130 356Q106 362 100 386Q94 362 70 356Q94 350 100 326Z" fill="#9b7bc8"/>
+  <path d="M408 250Q413 269 432 274Q413 279 408 298Q403 279 384 274Q403 269 408 250Z" fill="#ff85a2"/>
+</svg>
